@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="start-screen">
+        <h1>Quiz Game</h1>
+        <p>Select Difficulty Level:</p>
+        <button id="low-btn">Low (Easy)</button>
+        <button id="medium-btn">Medium (Tricky)</button>
+        <button id="high-btn">High (Hard)</button>
+    </div>
+    <div id="quiz-screen" class="hidden">
+        <p id="live-score">Score: 0/10</p>
+        <h2 id="question">Question</h2>
+        <div id="options">
+            <button class="option-btn">Option 1</button>
+            <button class="option-btn">Option 2</button>
+            <button class="option-btn">Option 3</button>
+            <button class="option-btn">Option 4</button>
+        </div>
+        <button id="submit-btn" class="hidden">Submit</button>
+        <div id="feedback" class="hidden">
+            <p id="correct-answer"></p>
+            <button id="next-btn">Next</button>
+        </div>
+    </div>
+    <div id="result-screen" class="hidden">
+        <h2>Quiz Complete!</h2>
+        <p id="score">Your Score: </p>
+        <button id="restart-btn">Restart</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
